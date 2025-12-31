@@ -1,0 +1,14 @@
+# Data Science Assignment – Web3 Trading Team
+
+## Candidate
+Greeshma D J
+
+## Google Colab Notebook
+Notebook 1:
+ https://colab.research.google.com/drive/1QMFdjM8l1uqo7y1o7ClEKsxR3itc6V0q#scrollTo=115-Dr4UKHrZ
+
+## Project Structure
+This repository follows the standardized submission format provided in the assignment instructions.
+
+## Description
+This project analyzes trader behavior under different market sentiment conditions (Fear vs Greed) by combining historical trader data with Bitcoin market sentiment data. The analysis focuses on trade activity, profitability, risk behavior (using trade size as a proxy), and win/loss patterns.
